@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.pem
+*.ppk
+node_modules/
+express.log
+flask.log
+*.log
